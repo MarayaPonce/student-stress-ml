@@ -1,0 +1,15 @@
+Variable 1,Variable 2,Correlation
+Have you recently experienced stress in your life?,Have you noticed a rapid heartbeat or palpitations?,0.44119236497635916
+Have you noticed a rapid heartbeat or palpitations?,Have you recently experienced stress in your life?,0.44119236497635916
+Have you been dealing with anxiety or tension recently?.1,Do you face any sleep problems or difficulties falling asleep?,0.3992462968032408
+Do you face any sleep problems or difficulties falling asleep?,Have you been dealing with anxiety or tension recently?.1,0.3992462968032408
+Is your working environment unpleasant or stressful?,Are you facing any difficulties with your professors or instructors?,0.3982895632910136
+Are you facing any difficulties with your professors or instructors?,Is your working environment unpleasant or stressful?,0.3982895632910136
+Do you have trouble concentrating on your academic tasks?,Do you get irritated easily?,0.39532433274887324
+Do you get irritated easily?,Do you have trouble concentrating on your academic tasks?,0.39532433274887324
+Have you been feeling sadness or low mood?,Do you have trouble concentrating on your academic tasks?,0.35769950052934
+Do you have trouble concentrating on your academic tasks?,Have you been feeling sadness or low mood?,0.35769950052934
+Have you been getting headaches more often than usual?,Do you get irritated easily?,0.3566037852271076
+Do you get irritated easily?,Have you been getting headaches more often than usual?,0.3566037852271076
+Do you feel overwhelmed with your academic workload?,"Are you in competition with your peers, and does it affect you?",0.3554850529952936
+"Are you in competition with your peers, and does it affect you?",Do you feel overwhelmed with your academic workload?,0.3554850529952936
